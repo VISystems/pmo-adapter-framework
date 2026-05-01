@@ -1,0 +1,16 @@
+{
+  "name": "@visystems/pmo-adapter-framework",
+  "version": "0.1.0",
+  "description": "Framework for building PMO tool adapters (Jira, Linear, ServiceNow, ADO, monday.com)",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.mts",
+  "exports": { ".": { "types": "./dist/index.d.mts", "import": "./dist/index.mjs" } },
+  "files": ["dist", "LICENSE", "README.md"],
+  "engines": { "node": ">=22.0.0" },
+  "scripts": { "build": "tsup", "typecheck": "tsc --noEmit", "test": "vitest run" },
+  "dependencies": { "zod": "^3.24.0" },
+  "devDependencies": { "@types/node": "^22.10.5", "tsup": "^8.4.0", "typescript": "^5.7.2", "vitest": "^3.1.0" },
+  "publishConfig": { "access": "public" }
+}
